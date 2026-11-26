@@ -1,0 +1,2310 @@
+{
+  "rows": [
+    {
+      "label": "1366x768 Dining Tables",
+      "rect": {
+        "x": 813.828125,
+        "y": 127,
+        "width": 265,
+        "height": 104.78125,
+        "top": 127,
+        "right": 1078.828125,
+        "bottom": 231.78125,
+        "left": 813.828125
+      },
+      "height": 768,
+      "scroll": 105,
+      "client": 105,
+      "links": [
+        {
+          "text": "Rectangle",
+          "top": 127.10005950927734,
+          "bottom": 179.49069213867188,
+          "hit": true
+        },
+        {
+          "text": "Round",
+          "top": 179.49069213867188,
+          "bottom": 231.88131713867188,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1366x768 Meeting Place",
+      "rect": {
+        "x": 813.828125,
+        "y": 310.5625,
+        "width": 265,
+        "height": 157.171875,
+        "top": 310.5625,
+        "right": 1078.828125,
+        "bottom": 467.734375,
+        "left": 813.828125
+      },
+      "height": 768,
+      "scroll": 157,
+      "client": 157,
+      "links": [
+        {
+          "text": "Seminar",
+          "top": 310.6625671386719,
+          "bottom": 363.0531921386719,
+          "hit": true
+        },
+        {
+          "text": "Meeting",
+          "top": 363.0531921386719,
+          "bottom": 415.4438171386719,
+          "hit": true
+        },
+        {
+          "text": "Lectern",
+          "top": 415.4438171386719,
+          "bottom": 467.8344421386719,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1366x768 Drink Service",
+      "rect": {
+        "x": 813.828125,
+        "y": 415.34375,
+        "width": 265,
+        "height": 157.171875,
+        "top": 415.34375,
+        "right": 1078.828125,
+        "bottom": 572.515625,
+        "left": 813.828125
+      },
+      "height": 768,
+      "scroll": 157,
+      "client": 157,
+      "links": [
+        {
+          "text": "Front Bar",
+          "top": 415.4158020019531,
+          "bottom": 467.8064270019531,
+          "hit": true
+        },
+        {
+          "text": "Back Bar",
+          "top": 467.8064270019531,
+          "bottom": 520.197021484375,
+          "hit": true
+        },
+        {
+          "text": "Ice Wells",
+          "top": 520.1970825195312,
+          "bottom": 572.587646484375,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1366x768 Chairs",
+      "rect": {
+        "x": 813.828125,
+        "y": 467.734375,
+        "width": 265,
+        "height": 104.78125,
+        "top": 467.734375,
+        "right": 1078.828125,
+        "bottom": 572.515625,
+        "left": 813.828125
+      },
+      "height": 768,
+      "scroll": 105,
+      "client": 105,
+      "links": [
+        {
+          "text": "Portare Chair",
+          "top": 467.8342590332031,
+          "bottom": 520.224853515625,
+          "hit": true
+        },
+        {
+          "text": "Chair Dolly",
+          "top": 520.224853515625,
+          "bottom": 572.615478515625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1366x768 Transport & Storage",
+      "rect": {
+        "x": 813.828125,
+        "y": 441.65625,
+        "width": 265,
+        "height": 314.34375,
+        "top": 441.65625,
+        "right": 1078.828125,
+        "bottom": 756,
+        "left": 813.828125
+      },
+      "height": 768,
+      "scroll": 314,
+      "client": 314,
+      "links": [
+        {
+          "text": "Storage Credenza",
+          "top": 441.7563171386719,
+          "bottom": 494.1469421386719,
+          "hit": true
+        },
+        {
+          "text": "5 Table Cart",
+          "top": 494.1469421386719,
+          "bottom": 546.5375366210938,
+          "hit": true
+        },
+        {
+          "text": "10 Table Trailer",
+          "top": 546.5375366210938,
+          "bottom": 598.92822265625,
+          "hit": true
+        },
+        {
+          "text": "Storage Crate",
+          "top": 598.92822265625,
+          "bottom": 651.31884765625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Cart",
+          "top": 651.31884765625,
+          "bottom": 703.70947265625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer",
+          "top": 703.70947265625,
+          "bottom": 756.10009765625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1366x768 Accessories",
+      "rect": {
+        "x": 813.828125,
+        "y": 336.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 336.875,
+        "right": 1078.828125,
+        "bottom": 756,
+        "left": 813.828125
+      },
+      "height": 768,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 336.9750671386719,
+          "bottom": 389.3656921386719,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 389.3656921386719,
+          "bottom": 441.7563171386719,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 441.7563171386719,
+          "bottom": 494.1469421386719,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 494.1469421386719,
+          "bottom": 546.53759765625,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 546.53759765625,
+          "bottom": 598.92822265625,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 598.92822265625,
+          "bottom": 651.31884765625,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 651.31884765625,
+          "bottom": 703.70947265625,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 703.70947265625,
+          "bottom": 756.10009765625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1366x768 keyboard",
+      "rect": {
+        "x": 813.828125,
+        "y": 336.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 336.875,
+        "right": 1078.828125,
+        "bottom": 756,
+        "left": 813.828125
+      },
+      "height": 768,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 336.875,
+          "bottom": 389.265625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 389.265625,
+          "bottom": 441.65625,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 441.65625,
+          "bottom": 494.046875,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 494.046875,
+          "bottom": 546.4375,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 546.4375,
+          "bottom": 598.828125,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 598.828125,
+          "bottom": 651.21875,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 651.21875,
+          "bottom": 703.609375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 703.609375,
+          "bottom": 756,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1366x768 resized",
+      "rect": {
+        "x": 813.828125,
+        "y": 218.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 218.875,
+        "right": 1078.828125,
+        "bottom": 638,
+        "left": 813.828125
+      },
+      "height": 650,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 218.875,
+          "bottom": 271.265625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 271.265625,
+          "bottom": 323.65625,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 323.65625,
+          "bottom": 376.046875,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 376.046875,
+          "bottom": 428.4375,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 428.4375,
+          "bottom": 480.828125,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 480.828125,
+          "bottom": 533.21875,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 533.21875,
+          "bottom": 585.609375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 585.609375,
+          "bottom": 638,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1366x768 product page",
+      "rect": {
+        "x": 813.828125,
+        "y": 218.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 218.875,
+        "right": 1078.828125,
+        "bottom": 638,
+        "left": 813.828125
+      },
+      "height": 650,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 218.94705200195312,
+          "bottom": 271.3376770019531,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 271.3376770019531,
+          "bottom": 323.7283020019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 323.7283020019531,
+          "bottom": 376.1189270019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 376.1189270019531,
+          "bottom": 428.5095520019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 428.5095520019531,
+          "bottom": 480.9001770019531,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 480.9001770019531,
+          "bottom": 533.290771484375,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 533.290771484375,
+          "bottom": 585.681396484375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 585.681396484375,
+          "bottom": 638.072021484375,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x600 Dining Tables",
+      "rect": {
+        "x": 749.203125,
+        "y": 127,
+        "width": 265,
+        "height": 104.78125,
+        "top": 127,
+        "right": 1014.203125,
+        "bottom": 231.78125,
+        "left": 749.203125
+      },
+      "height": 600,
+      "scroll": 105,
+      "client": 105,
+      "links": [
+        {
+          "text": "Rectangle",
+          "top": 127.10005950927734,
+          "bottom": 179.49069213867188,
+          "hit": true
+        },
+        {
+          "text": "Round",
+          "top": 179.49069213867188,
+          "bottom": 231.88131713867188,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x600 Meeting Place",
+      "rect": {
+        "x": 749.203125,
+        "y": 310.5625,
+        "width": 265,
+        "height": 157.171875,
+        "top": 310.5625,
+        "right": 1014.203125,
+        "bottom": 467.734375,
+        "left": 749.203125
+      },
+      "height": 600,
+      "scroll": 157,
+      "client": 157,
+      "links": [
+        {
+          "text": "Seminar",
+          "top": 310.6623840332031,
+          "bottom": 363.0530090332031,
+          "hit": true
+        },
+        {
+          "text": "Meeting",
+          "top": 363.0530090332031,
+          "bottom": 415.443603515625,
+          "hit": true
+        },
+        {
+          "text": "Lectern",
+          "top": 415.4436340332031,
+          "bottom": 467.8342590332031,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x600 Drink Service",
+      "rect": {
+        "x": 749.203125,
+        "y": 415.34375,
+        "width": 265,
+        "height": 157.171875,
+        "top": 415.34375,
+        "right": 1014.203125,
+        "bottom": 572.515625,
+        "left": 749.203125
+      },
+      "height": 600,
+      "scroll": 157,
+      "client": 157,
+      "links": [
+        {
+          "text": "Front Bar",
+          "top": 415.4158020019531,
+          "bottom": 467.8064270019531,
+          "hit": true
+        },
+        {
+          "text": "Back Bar",
+          "top": 467.8064270019531,
+          "bottom": 520.197021484375,
+          "hit": true
+        },
+        {
+          "text": "Ice Wells",
+          "top": 520.1970825195312,
+          "bottom": 572.587646484375,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x600 Chairs",
+      "rect": {
+        "x": 749.203125,
+        "y": 467.734375,
+        "width": 265,
+        "height": 104.78125,
+        "top": 467.734375,
+        "right": 1014.203125,
+        "bottom": 572.515625,
+        "left": 749.203125
+      },
+      "height": 600,
+      "scroll": 105,
+      "client": 105,
+      "links": [
+        {
+          "text": "Portare Chair",
+          "top": 467.8344421386719,
+          "bottom": 520.2250366210938,
+          "hit": true
+        },
+        {
+          "text": "Chair Dolly",
+          "top": 520.2250366210938,
+          "bottom": 572.6156616210938,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x600 Transport & Storage",
+      "rect": {
+        "x": 749.203125,
+        "y": 273.65625,
+        "width": 265,
+        "height": 314.34375,
+        "top": 273.65625,
+        "right": 1014.203125,
+        "bottom": 588,
+        "left": 749.203125
+      },
+      "height": 600,
+      "scroll": 314,
+      "client": 314,
+      "links": [
+        {
+          "text": "Storage Credenza",
+          "top": 273.7563171386719,
+          "bottom": 326.1469421386719,
+          "hit": true
+        },
+        {
+          "text": "5 Table Cart",
+          "top": 326.1469421386719,
+          "bottom": 378.5375671386719,
+          "hit": true
+        },
+        {
+          "text": "10 Table Trailer",
+          "top": 378.5375671386719,
+          "bottom": 430.9281921386719,
+          "hit": true
+        },
+        {
+          "text": "Storage Crate",
+          "top": 430.9281921386719,
+          "bottom": 483.3188171386719,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Cart",
+          "top": 483.3188171386719,
+          "bottom": 535.70947265625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer",
+          "top": 535.70947265625,
+          "bottom": 588.10009765625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x600 Accessories",
+      "rect": {
+        "x": 749.203125,
+        "y": 168.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 168.875,
+        "right": 1014.203125,
+        "bottom": 588,
+        "left": 749.203125
+      },
+      "height": 600,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 168.94705200195312,
+          "bottom": 221.33767700195312,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 221.33767700195312,
+          "bottom": 273.7283020019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 273.7283020019531,
+          "bottom": 326.1189270019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 326.1189270019531,
+          "bottom": 378.5095520019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 378.5095520019531,
+          "bottom": 430.9001770019531,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 430.9001770019531,
+          "bottom": 483.2908020019531,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 483.2908020019531,
+          "bottom": 535.681396484375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 535.681396484375,
+          "bottom": 588.072021484375,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x600 keyboard",
+      "rect": {
+        "x": 749.203125,
+        "y": 168.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 168.875,
+        "right": 1014.203125,
+        "bottom": 588,
+        "left": 749.203125
+      },
+      "height": 600,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 168.875,
+          "bottom": 221.265625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 221.265625,
+          "bottom": 273.65625,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 273.65625,
+          "bottom": 326.046875,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 326.046875,
+          "bottom": 378.4375,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 378.4375,
+          "bottom": 430.828125,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 430.828125,
+          "bottom": 483.21875,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 483.21875,
+          "bottom": 535.609375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 535.609375,
+          "bottom": 588,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x600 resized",
+      "rect": {
+        "x": 749.203125,
+        "y": 218.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 218.875,
+        "right": 1014.203125,
+        "bottom": 638,
+        "left": 749.203125
+      },
+      "height": 650,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 218.94705200195312,
+          "bottom": 271.3376770019531,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 271.3376770019531,
+          "bottom": 323.7283020019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 323.7283020019531,
+          "bottom": 376.1189270019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 376.1189270019531,
+          "bottom": 428.5095520019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 428.5095520019531,
+          "bottom": 480.9001770019531,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 480.9001770019531,
+          "bottom": 533.290771484375,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 533.290771484375,
+          "bottom": 585.681396484375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 585.681396484375,
+          "bottom": 638.072021484375,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x600 product page",
+      "rect": {
+        "x": 749.203125,
+        "y": 218.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 218.875,
+        "right": 1014.203125,
+        "bottom": 638,
+        "left": 749.203125
+      },
+      "height": 650,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 218.94700622558594,
+          "bottom": 271.337646484375,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 271.337646484375,
+          "bottom": 323.728271484375,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 323.728271484375,
+          "bottom": 376.118896484375,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 376.118896484375,
+          "bottom": 428.509521484375,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 428.509521484375,
+          "bottom": 480.900146484375,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 480.9001159667969,
+          "bottom": 533.290771484375,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 533.290771484375,
+          "bottom": 585.681396484375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 585.681396484375,
+          "bottom": 638.072021484375,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1920x1080 Dining Tables",
+      "rect": {
+        "x": 1112.515625,
+        "y": 127,
+        "width": 265,
+        "height": 104.78125,
+        "top": 127,
+        "right": 1377.515625,
+        "bottom": 231.78125,
+        "left": 1112.515625
+      },
+      "height": 1080,
+      "scroll": 105,
+      "client": 105,
+      "links": [
+        {
+          "text": "Rectangle",
+          "top": 127.10005950927734,
+          "bottom": 179.49069213867188,
+          "hit": true
+        },
+        {
+          "text": "Round",
+          "top": 179.49069213867188,
+          "bottom": 231.88131713867188,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1920x1080 Meeting Place",
+      "rect": {
+        "x": 1112.515625,
+        "y": 310.5625,
+        "width": 265,
+        "height": 157.171875,
+        "top": 310.5625,
+        "right": 1377.515625,
+        "bottom": 467.734375,
+        "left": 1112.515625
+      },
+      "height": 1080,
+      "scroll": 157,
+      "client": 157,
+      "links": [
+        {
+          "text": "Seminar",
+          "top": 310.6625671386719,
+          "bottom": 363.0531921386719,
+          "hit": true
+        },
+        {
+          "text": "Meeting",
+          "top": 363.0531921386719,
+          "bottom": 415.4438171386719,
+          "hit": true
+        },
+        {
+          "text": "Lectern",
+          "top": 415.4438171386719,
+          "bottom": 467.8344421386719,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1920x1080 Drink Service",
+      "rect": {
+        "x": 1112.515625,
+        "y": 415.34375,
+        "width": 265,
+        "height": 157.171875,
+        "top": 415.34375,
+        "right": 1377.515625,
+        "bottom": 572.515625,
+        "left": 1112.515625
+      },
+      "height": 1080,
+      "scroll": 157,
+      "client": 157,
+      "links": [
+        {
+          "text": "Front Bar",
+          "top": 415.4438171386719,
+          "bottom": 467.8344421386719,
+          "hit": true
+        },
+        {
+          "text": "Back Bar",
+          "top": 467.8344421386719,
+          "bottom": 520.2250366210938,
+          "hit": true
+        },
+        {
+          "text": "Ice Wells",
+          "top": 520.2250366210938,
+          "bottom": 572.61572265625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1920x1080 Chairs",
+      "rect": {
+        "x": 1112.515625,
+        "y": 467.734375,
+        "width": 265,
+        "height": 104.78125,
+        "top": 467.734375,
+        "right": 1377.515625,
+        "bottom": 572.515625,
+        "left": 1112.515625
+      },
+      "height": 1080,
+      "scroll": 105,
+      "client": 105,
+      "links": [
+        {
+          "text": "Portare Chair",
+          "top": 467.8690490722656,
+          "bottom": 520.2597045898438,
+          "hit": true
+        },
+        {
+          "text": "Chair Dolly",
+          "top": 520.2597045898438,
+          "bottom": 572.6503295898438,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1920x1080 Transport & Storage",
+      "rect": {
+        "x": 1112.515625,
+        "y": 520.125,
+        "width": 265,
+        "height": 314.34375,
+        "top": 520.125,
+        "right": 1377.515625,
+        "bottom": 834.46875,
+        "left": 1112.515625
+      },
+      "height": 1080,
+      "scroll": 314,
+      "client": 314,
+      "links": [
+        {
+          "text": "Storage Credenza",
+          "top": 520.224853515625,
+          "bottom": 572.615478515625,
+          "hit": true
+        },
+        {
+          "text": "5 Table Cart",
+          "top": 572.615478515625,
+          "bottom": 625.006103515625,
+          "hit": true
+        },
+        {
+          "text": "10 Table Trailer",
+          "top": 625.006103515625,
+          "bottom": 677.396728515625,
+          "hit": true
+        },
+        {
+          "text": "Storage Crate",
+          "top": 677.396728515625,
+          "bottom": 729.787353515625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Cart",
+          "top": 729.787353515625,
+          "bottom": 782.177978515625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer",
+          "top": 782.177978515625,
+          "bottom": 834.568603515625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1920x1080 Accessories",
+      "rect": {
+        "x": 1112.515625,
+        "y": 572.515625,
+        "width": 265,
+        "height": 419.125,
+        "top": 572.515625,
+        "right": 1377.515625,
+        "bottom": 991.640625,
+        "left": 1112.515625
+      },
+      "height": 1080,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 572.6156616210938,
+          "bottom": 625.0062866210938,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 625.0062866210938,
+          "bottom": 677.3969116210938,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 677.3969116210938,
+          "bottom": 729.78759765625,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 729.78759765625,
+          "bottom": 782.17822265625,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 782.17822265625,
+          "bottom": 834.56884765625,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 834.56884765625,
+          "bottom": 886.95947265625,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 886.95947265625,
+          "bottom": 939.35009765625,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 939.35009765625,
+          "bottom": 991.74072265625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1920x1080 keyboard",
+      "rect": {
+        "x": 1112.515625,
+        "y": 572.515625,
+        "width": 265,
+        "height": 419.125,
+        "top": 572.515625,
+        "right": 1377.515625,
+        "bottom": 991.640625,
+        "left": 1112.515625
+      },
+      "height": 1080,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 572.515625,
+          "bottom": 624.90625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 624.90625,
+          "bottom": 677.296875,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 677.296875,
+          "bottom": 729.6875,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 729.6875,
+          "bottom": 782.078125,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 782.078125,
+          "bottom": 834.46875,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 834.46875,
+          "bottom": 886.859375,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 886.859375,
+          "bottom": 939.25,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 939.25,
+          "bottom": 991.640625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1920x1080 resized",
+      "rect": {
+        "x": 1112.515625,
+        "y": 218.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 218.875,
+        "right": 1377.515625,
+        "bottom": 638,
+        "left": 1112.515625
+      },
+      "height": 650,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 218.875,
+          "bottom": 271.265625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 271.265625,
+          "bottom": 323.65625,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 323.65625,
+          "bottom": 376.046875,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 376.046875,
+          "bottom": 428.4375,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 428.4375,
+          "bottom": 480.828125,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 480.828125,
+          "bottom": 533.21875,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 533.21875,
+          "bottom": 585.609375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 585.609375,
+          "bottom": 638,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1920x1080 product page",
+      "rect": {
+        "x": 1112.515625,
+        "y": 218.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 218.875,
+        "right": 1377.515625,
+        "bottom": 638,
+        "left": 1112.515625
+      },
+      "height": 650,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 218.89488220214844,
+          "bottom": 271.2854919433594,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 271.2854919433594,
+          "bottom": 323.6761474609375,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 323.6761169433594,
+          "bottom": 376.0667419433594,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 376.0667724609375,
+          "bottom": 428.4573974609375,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 428.4573974609375,
+          "bottom": 480.8480224609375,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 480.8479919433594,
+          "bottom": 533.2386474609375,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 533.2386474609375,
+          "bottom": 585.6292724609375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 585.6292724609375,
+          "bottom": 638.0198974609375,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1100x700 Dining Tables",
+      "rect": {
+        "x": 786.234375,
+        "y": 127,
+        "width": 265,
+        "height": 104.78125,
+        "top": 127,
+        "right": 1051.234375,
+        "bottom": 231.78125,
+        "left": 786.234375
+      },
+      "height": 700,
+      "scroll": 105,
+      "client": 105,
+      "links": [
+        {
+          "text": "Rectangle",
+          "top": 127.07190704345703,
+          "bottom": 179.4625244140625,
+          "hit": true
+        },
+        {
+          "text": "Round",
+          "top": 179.4625244140625,
+          "bottom": 231.8531494140625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1100x700 Meeting Place",
+      "rect": {
+        "x": 786.234375,
+        "y": 310.5625,
+        "width": 265,
+        "height": 157.171875,
+        "top": 310.5625,
+        "right": 1051.234375,
+        "bottom": 467.734375,
+        "left": 786.234375
+      },
+      "height": 700,
+      "scroll": 157,
+      "client": 157,
+      "links": [
+        {
+          "text": "Seminar",
+          "top": 310.5953674316406,
+          "bottom": 362.98602294921875,
+          "hit": true
+        },
+        {
+          "text": "Meeting",
+          "top": 362.98602294921875,
+          "bottom": 415.37664794921875,
+          "hit": true
+        },
+        {
+          "text": "Lectern",
+          "top": 415.37664794921875,
+          "bottom": 467.76727294921875,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1100x700 Drink Service",
+      "rect": {
+        "x": 786.234375,
+        "y": 415.34375,
+        "width": 265,
+        "height": 157.171875,
+        "top": 415.34375,
+        "right": 1051.234375,
+        "bottom": 572.515625,
+        "left": 786.234375
+      },
+      "height": 700,
+      "scroll": 157,
+      "client": 157,
+      "links": [
+        {
+          "text": "Front Bar",
+          "top": 415.4438171386719,
+          "bottom": 467.8344421386719,
+          "hit": true
+        },
+        {
+          "text": "Back Bar",
+          "top": 467.8344421386719,
+          "bottom": 520.2250366210938,
+          "hit": true
+        },
+        {
+          "text": "Ice Wells",
+          "top": 520.2250366210938,
+          "bottom": 572.61572265625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1100x700 Chairs",
+      "rect": {
+        "x": 786.234375,
+        "y": 467.734375,
+        "width": 265,
+        "height": 104.78125,
+        "top": 467.734375,
+        "right": 1051.234375,
+        "bottom": 572.515625,
+        "left": 786.234375
+      },
+      "height": 700,
+      "scroll": 105,
+      "client": 105,
+      "links": [
+        {
+          "text": "Portare Chair",
+          "top": 467.8342590332031,
+          "bottom": 520.224853515625,
+          "hit": true
+        },
+        {
+          "text": "Chair Dolly",
+          "top": 520.224853515625,
+          "bottom": 572.615478515625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1100x700 Transport & Storage",
+      "rect": {
+        "x": 786.234375,
+        "y": 373.65625,
+        "width": 265,
+        "height": 314.34375,
+        "top": 373.65625,
+        "right": 1051.234375,
+        "bottom": 688,
+        "left": 786.234375
+      },
+      "height": 700,
+      "scroll": 314,
+      "client": 314,
+      "links": [
+        {
+          "text": "Storage Credenza",
+          "top": 373.68896484375,
+          "bottom": 426.07958984375,
+          "hit": true
+        },
+        {
+          "text": "5 Table Cart",
+          "top": 426.07958984375,
+          "bottom": 478.47021484375,
+          "hit": true
+        },
+        {
+          "text": "10 Table Trailer",
+          "top": 478.47021484375,
+          "bottom": 530.86083984375,
+          "hit": true
+        },
+        {
+          "text": "Storage Crate",
+          "top": 530.86083984375,
+          "bottom": 583.25146484375,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Cart",
+          "top": 583.25146484375,
+          "bottom": 635.64208984375,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer",
+          "top": 635.64208984375,
+          "bottom": 688.03271484375,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1100x700 Accessories",
+      "rect": {
+        "x": 786.234375,
+        "y": 268.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 268.875,
+        "right": 1051.234375,
+        "bottom": 688,
+        "left": 786.234375
+      },
+      "height": 700,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 268.9470520019531,
+          "bottom": 321.3376770019531,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 321.3376770019531,
+          "bottom": 373.7283020019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 373.7283020019531,
+          "bottom": 426.1189270019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 426.1189270019531,
+          "bottom": 478.5095520019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 478.5095520019531,
+          "bottom": 530.900146484375,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 530.900146484375,
+          "bottom": 583.290771484375,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 583.290771484375,
+          "bottom": 635.681396484375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 635.681396484375,
+          "bottom": 688.072021484375,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1100x700 keyboard",
+      "rect": {
+        "x": 786.234375,
+        "y": 268.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 268.875,
+        "right": 1051.234375,
+        "bottom": 688,
+        "left": 786.234375
+      },
+      "height": 700,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 268.875,
+          "bottom": 321.265625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 321.265625,
+          "bottom": 373.65625,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 373.65625,
+          "bottom": 426.046875,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 426.046875,
+          "bottom": 478.4375,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 478.4375,
+          "bottom": 530.828125,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 530.828125,
+          "bottom": 583.21875,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 583.21875,
+          "bottom": 635.609375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 635.609375,
+          "bottom": 688,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1100x700 resized",
+      "rect": {
+        "x": 786.234375,
+        "y": 218.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 218.875,
+        "right": 1051.234375,
+        "bottom": 638,
+        "left": 786.234375
+      },
+      "height": 650,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 218.875,
+          "bottom": 271.265625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 271.265625,
+          "bottom": 323.65625,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 323.65625,
+          "bottom": 376.046875,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 376.046875,
+          "bottom": 428.4375,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 428.4375,
+          "bottom": 480.828125,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 480.828125,
+          "bottom": 533.21875,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 533.21875,
+          "bottom": 585.609375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 585.609375,
+          "bottom": 638,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1100x700 product page",
+      "rect": {
+        "x": 786.234375,
+        "y": 218.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 218.875,
+        "right": 1051.234375,
+        "bottom": 638,
+        "left": 786.234375
+      },
+      "height": 650,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 218.89486694335938,
+          "bottom": 271.2854919433594,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 271.2854919433594,
+          "bottom": 323.6761169433594,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 323.6761169433594,
+          "bottom": 376.0667419433594,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 376.0667419433594,
+          "bottom": 428.4573669433594,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 428.4573669433594,
+          "bottom": 480.8479919433594,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 480.8479919433594,
+          "bottom": 533.2386474609375,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 533.2386474609375,
+          "bottom": 585.6292724609375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 585.6292724609375,
+          "bottom": 638.0198974609375,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x480 Dining Tables",
+      "rect": {
+        "x": 749.203125,
+        "y": 127,
+        "width": 265,
+        "height": 104.78125,
+        "top": 127,
+        "right": 1014.203125,
+        "bottom": 231.78125,
+        "left": 749.203125
+      },
+      "height": 480,
+      "scroll": 105,
+      "client": 105,
+      "links": [
+        {
+          "text": "Rectangle",
+          "top": 127.07205963134766,
+          "bottom": 179.46267700195312,
+          "hit": true
+        },
+        {
+          "text": "Round",
+          "top": 179.46267700195312,
+          "bottom": 231.85330200195312,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x480 Meeting Place",
+      "rect": {
+        "x": 749.203125,
+        "y": 310.5625,
+        "width": 265,
+        "height": 157.171875,
+        "top": 310.5625,
+        "right": 1014.203125,
+        "bottom": 467.734375,
+        "left": 749.203125
+      },
+      "height": 480,
+      "scroll": 157,
+      "client": 157,
+      "links": [
+        {
+          "text": "Seminar",
+          "top": 310.6625671386719,
+          "bottom": 363.0531921386719,
+          "hit": true
+        },
+        {
+          "text": "Meeting",
+          "top": 363.0531921386719,
+          "bottom": 415.4438171386719,
+          "hit": true
+        },
+        {
+          "text": "Lectern",
+          "top": 415.4438171386719,
+          "bottom": 467.8344421386719,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x480 Drink Service",
+      "rect": {
+        "x": 749.203125,
+        "y": 310.828125,
+        "width": 265,
+        "height": 157.171875,
+        "top": 310.828125,
+        "right": 1014.203125,
+        "bottom": 468,
+        "left": 749.203125
+      },
+      "height": 480,
+      "scroll": 157,
+      "client": 157,
+      "links": [
+        {
+          "text": "Front Bar",
+          "top": 310.9280090332031,
+          "bottom": 363.3186340332031,
+          "hit": true
+        },
+        {
+          "text": "Back Bar",
+          "top": 363.3186340332031,
+          "bottom": 415.709228515625,
+          "hit": true
+        },
+        {
+          "text": "Ice Wells",
+          "top": 415.7092590332031,
+          "bottom": 468.0998840332031,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x480 Chairs",
+      "rect": {
+        "x": 749.203125,
+        "y": 363.203125,
+        "width": 265,
+        "height": 104.78125,
+        "top": 363.203125,
+        "right": 1014.203125,
+        "bottom": 467.984375,
+        "left": 749.203125
+      },
+      "height": 480,
+      "scroll": 105,
+      "client": 105,
+      "links": [
+        {
+          "text": "Portare Chair",
+          "top": 363.3030090332031,
+          "bottom": 415.6936340332031,
+          "hit": true
+        },
+        {
+          "text": "Chair Dolly",
+          "top": 415.6936340332031,
+          "bottom": 468.084228515625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x480 Transport & Storage",
+      "rect": {
+        "x": 749.203125,
+        "y": 153.65625,
+        "width": 265,
+        "height": 314.34375,
+        "top": 153.65625,
+        "right": 1014.203125,
+        "bottom": 468,
+        "left": 749.203125
+      },
+      "height": 480,
+      "scroll": 314,
+      "client": 314,
+      "links": [
+        {
+          "text": "Storage Credenza",
+          "top": 153.75611877441406,
+          "bottom": 206.14674377441406,
+          "hit": true
+        },
+        {
+          "text": "5 Table Cart",
+          "top": 206.14674377441406,
+          "bottom": 258.537353515625,
+          "hit": true
+        },
+        {
+          "text": "10 Table Trailer",
+          "top": 258.5373840332031,
+          "bottom": 310.9280090332031,
+          "hit": true
+        },
+        {
+          "text": "Storage Crate",
+          "top": 310.927978515625,
+          "bottom": 363.318603515625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Cart",
+          "top": 363.318603515625,
+          "bottom": 415.709228515625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer",
+          "top": 415.7092590332031,
+          "bottom": 468.0998840332031,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x480 Accessories",
+      "rect": {
+        "x": 749.203125,
+        "y": 48.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 48.875,
+        "right": 1014.203125,
+        "bottom": 468,
+        "left": 749.203125
+      },
+      "height": 480,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 48.92477035522461,
+          "bottom": 101.31539916992188,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 101.31539916992188,
+          "bottom": 153.70602416992188,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 153.70602416992188,
+          "bottom": 206.09664916992188,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 206.09664916992188,
+          "bottom": 258.4872741699219,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 258.4872741699219,
+          "bottom": 310.8778991699219,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 310.8778991699219,
+          "bottom": 363.2685241699219,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 363.2685241699219,
+          "bottom": 415.6591491699219,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 415.6591491699219,
+          "bottom": 468.0497741699219,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x480 keyboard",
+      "rect": {
+        "x": 749.203125,
+        "y": 48.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 48.875,
+        "right": 1014.203125,
+        "bottom": 468,
+        "left": 749.203125
+      },
+      "height": 480,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 48.875,
+          "bottom": 101.265625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 101.265625,
+          "bottom": 153.65625,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 153.65625,
+          "bottom": 206.046875,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 206.046875,
+          "bottom": 258.4375,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 258.4375,
+          "bottom": 310.828125,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 310.828125,
+          "bottom": 363.21875,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 363.21875,
+          "bottom": 415.609375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 415.609375,
+          "bottom": 468,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x480 resized",
+      "rect": {
+        "x": 749.203125,
+        "y": 218.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 218.875,
+        "right": 1014.203125,
+        "bottom": 638,
+        "left": 749.203125
+      },
+      "height": 650,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 218.94705200195312,
+          "bottom": 271.3376770019531,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 271.3376770019531,
+          "bottom": 323.7283020019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 323.7283020019531,
+          "bottom": 376.1189270019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 376.1189270019531,
+          "bottom": 428.5095520019531,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 428.5095520019531,
+          "bottom": 480.9001770019531,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 480.9001770019531,
+          "bottom": 533.290771484375,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 533.290771484375,
+          "bottom": 585.681396484375,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 585.681396484375,
+          "bottom": 638.072021484375,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "1280x480 product page",
+      "rect": {
+        "x": 749.203125,
+        "y": 218.875,
+        "width": 265,
+        "height": 419.125,
+        "top": 218.875,
+        "right": 1014.203125,
+        "bottom": 638,
+        "left": 749.203125
+      },
+      "height": 650,
+      "scroll": 419,
+      "client": 419,
+      "links": [
+        {
+          "text": "10 Table Trailer Cover",
+          "top": 218.9077911376953,
+          "bottom": 271.29840087890625,
+          "hit": true
+        },
+        {
+          "text": "\u2018A\u2019 Frame Trailer Cover",
+          "top": 271.29840087890625,
+          "bottom": 323.68902587890625,
+          "hit": true
+        },
+        {
+          "text": "Bar Lighting Kit",
+          "top": 323.68902587890625,
+          "bottom": 376.07965087890625,
+          "hit": true
+        },
+        {
+          "text": "Bar Tie Down Kit",
+          "top": 376.07965087890625,
+          "bottom": 428.47027587890625,
+          "hit": true
+        },
+        {
+          "text": "Bar Lower Shelf Kit",
+          "top": 428.47027587890625,
+          "bottom": 480.86090087890625,
+          "hit": true
+        },
+        {
+          "text": "Seminar Privacy Panel",
+          "top": 480.8609313964844,
+          "bottom": 533.2515869140625,
+          "hit": true
+        },
+        {
+          "text": "Replacement  Parts",
+          "top": 533.2515869140625,
+          "bottom": 585.6422119140625,
+          "hit": true
+        },
+        {
+          "text": "Lecturn Logo Package",
+          "top": 585.6422119140625,
+          "bottom": 638.0328369140625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "label": "phone drawer unchanged",
+      "pass": true
+    }
+  ],
+  "errors": [
+    {
+      "label": "{\"width\":1366,\"height\":768}",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "label": "{\"width\":1366,\"height\":768}",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "label": "{\"width\":1280,\"height\":600}",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "label": "{\"width\":1280,\"height\":600}",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "label": "{\"width\":1920,\"height\":1080}",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "label": "{\"width\":1920,\"height\":1080}",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "label": "{\"width\":1100,\"height\":700}",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "label": "{\"width\":1100,\"height\":700}",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "label": "{\"width\":1280,\"height\":480}",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "label": "{\"width\":1280,\"height\":480}",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    }
+  ]
+}
