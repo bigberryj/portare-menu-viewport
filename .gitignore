@@ -1,0 +1,4 @@
+node_modules/
+.env*
+/evidence/private/
+*.zip

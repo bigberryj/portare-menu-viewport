@@ -1,0 +1,3 @@
+# Architecture
+
+PHP enqueues one dependency-free footer script. The script preserves original inline positioning properties, processes active parent menus before descendants, caps excessively tall menus and clamps vertical bounds with 12px clearance. Flyouts under scrollable parents use viewport positioning to avoid clipping. Blocksy remains responsible for activation, closing and horizontal direction. Pointer/focus/class changes, font loading, scroll and resize schedule one animation-frame layout pass. No continuous polling or style-observer feedback. Original styles are restored before measuring and when a desktop header becomes hidden.
